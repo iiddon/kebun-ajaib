@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Kebun Ajaib Berkelana</title>
+<meta name="theme-color" content="#3b2414">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kebun Ajaib">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="cv" aria-label="Dunia permainan"></canvas>
+<div id="rain" aria-hidden="true"></div>
+
+<!-- Beranda -->
+<section id="home" class="screen">
+  <div class="title">
+    <div class="t1">Kebun Ajaib</div>
+    <div class="t2">Berkelana</div>
+  </div>
+  <div class="pn menu">
+    <button class="bt main" id="btContinue"><span>Lanjutkan</span><small id="saveInfo"></small></button>
+    <button class="bt" id="btNew">Petualangan Baru</button>
+    <button class="bt" id="btAlmanakHome">Almanak</button>
+    <button class="bt" id="btSettingsHome">Pengaturan</button>
+  </div>
+  <div class="credit">Grafik: ArMM1998 &amp; josehzz (OpenGameArt, CC0)</div>
+</section>
+
+<!-- HUD -->
+<section id="hud" class="screen hidden">
+  <div class="pn hudInfo">
+    <div class="row1"><span id="hDay"></span><span id="hTime"></span></div>
+    <div class="row2"><span id="hPlace"></span><span id="hWeather"></span></div>
+    <div class="row3"><span class="lbl">Tenaga</span><div class="bar"><div id="hEnergy"></div></div><span class="coin"><i class="coinIc"></i><b id="hCoins"></b></span></div>
+  </div>
+  <div class="hudBtns">
+    <button class="pn ib" id="btBag" aria-label="Tas"><span class="ico ico-bag"></span><span>Tas</span></button>
+    <button class="pn ib" id="btOrders" aria-label="Pesanan"><span class="ico ico-order"></span><span>Pesanan</span><em id="ordBadge" class="badge hidden"></em></button>
+    <button class="pn ib" id="btAlmanak" aria-label="Almanak"><span class="ico ico-book"></span><span>Almanak</span></button>
+    <button class="pn ib" id="btMenu" aria-label="Menu"><span class="ico ico-menu"></span><span>Menu</span></button>
+  </div>
+  <div class="pn hotbar" id="hotbar"></div>
+  <div id="toast" class="pn toast hidden"></div>
+</section>
+
+<!-- Panel -->
+<div id="veil" class="hidden"></div>
+<div id="panel" class="pn panel hidden" role="dialog" aria-modal="true">
+  <div class="phead"><h2 id="pTitle"></h2><button class="x" id="pClose" aria-label="Tutup">×</button></div>
+  <div class="pbody" id="pBody"></div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
